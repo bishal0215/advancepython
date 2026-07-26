@@ -14,7 +14,7 @@ for i in range(n):
     print(f"Enter the product details:")
     for j in range(4):
         
-        product= float(input(f"Enter the price of product{j+1}"))
+        product= float(input(f"Enter the price of product{j+1}: "))
         product_price.append(product)
     products.append(product_price)
 
